@@ -31,4 +31,4 @@ Kullanıcı tüm bu işlemlerden sonra rezervasyon ücreti hesaplanması amacı 
 
 Son olarak kullanıcının seçmiş olduğu dönemde her hafta için oteldeki dolu odaların %’si gösterilecektir. Ve kullanıcıya tekrar bir seçim yapıp yapmayacağı sorulacaktır. Kullanıcı yeni bir rezervasyon işlemi daha yapmak isterse döngü başa dönmeli ve tüm işlemler tekrarlanmalıdır.
 
-> Bu ödev "CELAL BAYAR ÜNİVERSİTESİ HASAN FERDİ TURGUTLU TEKNOLOJİ FAKÜLTESİ YAZILIM MÜHENDİSLİĞİ" Öğrencilerine verilmiş olan bir ödevdir, ödev içeriği, gereksinim ve dökümanları ilgili akademisyenler tarafından hazırlanmıştır. Sorun teşkil etmesi ve ya fikri telif hakları gibi hallerde bu içerik silinecektir!
+> Bu ödev "CELAL BAYAR ÜNİVERSİTESİ HASAN FERDİ TURGUTLU TEKNOLOJİ FAKÜLTESİ YAZILIM MÜHENDİSLİĞİ" Öğrencilerine verilmiş olan bir ödevdir, ödev içeriği, gereksinim ve dökümanları ilgili akademisyenler tarafından hazırlanmıştır. Sorun teşkil etmesi ve ya fikri telif hakları beyanı gibi hallerde bu içerik silinecektir!
