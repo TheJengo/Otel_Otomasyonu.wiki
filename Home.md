@@ -1,6 +1,6 @@
-Welcome to the Otel_Otomasyonu wiki!
-
 # Otel Otomasyon Sistemi
+
+***
 
 Otelde kalma fiyatı yılın zamanına ve rezervasyon tipine göre değişir. Oda tipine, müşterinin tercih ettiği zamana göre fiyat belirlemesi yapılır.
 Otelde 3 çeşit oda tipi bulunmaktadır. 100 odası bulunan otelde tek sayılı odalar Standart odalara dâhil olurken, çift sayılı odalardan 6’nın katı olan odalar Large-Deluxe odalara, geriye kalan odalar Deluxe odalara dâhildir.
