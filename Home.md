@@ -9,7 +9,7 @@ Otelde 3 çeşit oda tipi bulunmaktadır. 100 odası bulunan otelde tek sayılı
 
  2. **Deluxe:** Bu oda tipine ait ücretler, yaz döneminde gecelik kişi başı 90$, bahar dönemlerinde 75$, sonbahar döneminde ise 50$ olacak şekilde belirlenmiştir. Oda en fazla 4 kişi almakta ve ücret müşterinin girdiği kişi sayısına göre hesaplanmaktadır.
 
-3. **Large- Deluxe:** Bu odaların ücreti hesaplanırken, kişi sayısı göz önünde bulundurulmaz. Yaz döneminde günlük 400$, bahar dönemlerinde 300$, sonbahar dönemlerinde 250$’tir. Bu odada en fazla 7 kişi kalabilir.
+3. **Large-Deluxe:** Bu odaların ücreti hesaplanırken, kişi sayısı göz önünde bulundurulmaz. Yaz döneminde günlük 400$, bahar dönemlerinde 300$, sonbahar dönemlerinde 250$’tir. Bu odada en fazla 7 kişi kalabilir.
 Kullanıcı sisteme ilk olarak girdiğinde hangi mevsimde rezervasyon yapılacağı seçilmelidir.
 
 ![Output1](http://tinypic.com/r/zv75vq/9)
